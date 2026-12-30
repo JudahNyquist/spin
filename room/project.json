@@ -1,0 +1,10 @@
+{
+  "title":"Spin",
+  "type":"web",
+  "file":"index.html",
+  "description":"A record player that follows Windows media playback.",
+  "general":{"properties":{"scene":{
+    "type":"combo","text":"Scene","value":"0","order":0,
+    "options":[{"label":"Listening Room","value":"0"},{"label":"After Hours","value":"1"},{"label":"Turntable","value":"2"}]
+  }}}
+}
